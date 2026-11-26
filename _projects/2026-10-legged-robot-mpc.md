@@ -34,13 +34,13 @@ The controllers are implemented in `ROS 2 C++` and can be found in <a href='http
 <table align="center">
   <tr>
     <td align="center" width="17%">
-      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/h2_mpc_future_robot_visualization.gif?raw=true" style="width: 100%; height: auto;" alt="Unitree H2 MPC future robot visualization" />
+      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/h2_mpc_future_robot_visualization.gif" style="width: 100%; height: auto;" alt="Unitree H2 MPC future robot visualization" />
     </td>
     <td align="center" width="58%">
-      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/h2_run.gif?raw=true" style="width: 100%; height: auto;" alt="H2 runs, stops, stumbles, and regains balance" />
+      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/h2_run.gif" style="width: 100%; height: auto;" alt="H2 runs, stops, stumbles, and regains balance" />
     </td>
     <td align="center" width="25%">
-      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/h2_uneven_terrain.gif?raw=true" style="width: 100%; height: auto;" alt="H2 walking on uneven terrain with proprioception only" />
+      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/h2_uneven_terrain.gif" style="width: 100%; height: auto;" alt="H2 walking on uneven terrain with proprioception only" />
     </td>
   </tr>
   <tr>
@@ -55,13 +55,13 @@ The controllers are implemented in `ROS 2 C++` and can be found in <a href='http
 <table align="center">
   <tr>
     <td align="center" width="31%">
-      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/upkie_standup_course.gif?raw=true" style="width: 100%; height: auto;" alt="Upkie stands up and drives through a terrain course" />
+      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/upkie_standup_course.gif" style="width: 100%; height: auto;" alt="Upkie stands up and drives through a terrain course" />
     </td>
     <td align="center" width="35%">
-      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/pineapple_wheel_drive.gif?raw=true" style="width: 100%; height: auto;" alt="Wheel-legged biped stands up from sitting and drives off" />
+      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_wheel_drive.gif" style="width: 100%; height: auto;" alt="Wheel-legged biped stands up from sitting and drives off" />
     </td>
     <td align="center" width="35%">
-      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/pineapple_gaits.gif?raw=true" style="width: 100%; height: auto;" alt="Wheel-legged biped steps over rough tiles, steps and ramps, then down a one-wheel ramp" />
+      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_gaits.gif" style="width: 100%; height: auto;" alt="Wheel-legged biped steps over rough tiles, steps and ramps, then down a one-wheel ramp" />
     </td>
   </tr>
   <tr>

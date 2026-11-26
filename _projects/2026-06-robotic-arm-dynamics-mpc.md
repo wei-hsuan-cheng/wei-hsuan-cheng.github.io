@@ -27,7 +27,7 @@ The controllers are implemented in `ROS 2 C++` and can be found in <a href='http
 # Demos
 
 <p align="center">
-  <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/dynamics_mpc_controller/ur5_moving_obstacles.gif?raw=true" width="800" alt="UR5 inverse-dynamics MPC tracking joint targets among moving obstacles" />
+  <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/dynamics_mpc_controller/ur5_moving_obstacles.gif" width="800" alt="UR5 inverse-dynamics MPC tracking joint targets among moving obstacles" />
   <br />
   <b>UR5 inverse-dynamics MPC</b><br />Joint target tracking while avoiding tracked moving obstacles (left: RViz with the MPC plan, future ghosts and obstacle predictions; right: MuJoCo)
 </p>

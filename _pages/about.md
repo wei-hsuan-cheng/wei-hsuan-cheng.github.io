@@ -26,15 +26,18 @@ I build MPC controllers that run in `ros2_control`, from robotic arms to humanoi
 
 <table align="center">
   <tr>
-    <td align="center" width="25%">
+    <td align="center" width="19%">
       <a href="/project/2026-10-legged-robot-mpc"><img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/h2_mpc_future_robot_visualization.gif?raw=true" style="width: 100%; height: auto;" alt="Unitree H2 walking with the MPC's future robot trajectory" /></a>
     </td>
-    <td align="center" width="75%">
+    <td align="center" width="22%">
+      <a href="/project/2026-10-legged-robot-mpc"><img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/pineapple_wheel_drive.gif?raw=true" style="width: 100%; height: auto;" alt="Wheeled-biped stands up from sitting and drives off" /></a>
+    </td>
+    <td align="center" width="59%">
       <a href="/project/2026-06-robotic-arm-dynamics-mpc"><img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/dynamics_mpc_controller/ur5_moving_obstacles.gif?raw=true" style="width: 100%; height: auto;" alt="UR5 inverse-dynamics MPC among moving obstacles" /></a>
     </td>
   </tr>
   <tr>
-    <td align="center"><b><a href="/project/2026-10-legged-robot-mpc">Legged Robot MPC</a></b><br />Whole-body inverse-dynamics MPC for humanoids and wheeled-bipeds</td>
+    <td align="center" colspan="2"><b><a href="/project/2026-10-legged-robot-mpc">Legged Robot MPC</a></b><br />Whole-body inverse-dynamics MPC for humanoids and wheeled-bipeds</td>
     <td align="center"><b><a href="/project/2026-06-robotic-arm-dynamics-mpc">Robotic Arm Dynamics MPC</a></b><br />Inverse- and forward-dynamics MPC for robotic arms</td>
   </tr>
 </table>

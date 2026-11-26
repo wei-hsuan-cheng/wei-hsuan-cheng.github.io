@@ -4,7 +4,7 @@ collection: projects
 permalink: /project/2026-10-legged-robot-mpc
 # excerpt: "Short description of project item number 1<br/><img src='/images/500x300.png'>"
 date: 2026-10-01
-excerpt: "Whole-body inverse-dynamics MPC in <code>ros2_control</code> for the Unitree G1 and H2 humanoids and the Upkie wheeled biped, closed on proprioceptive state estimation and tested in MuJoCo. <a href='https://github.com/wei-hsuan-cheng/legged_robot_mpc_controller' target='_blank' style='text-decoration: none;'><i class='fab fa-github' style=''></i><span style='margin-left: 0.13cm'>legged_robot_mpc_controller</span></a>"
+excerpt: "Whole-body inverse-dynamics MPC in <code>ros2_control</code> for the Unitree G1 and H2 humanoids and two wheeled bipeds, closed on proprioceptive state estimation and tested in MuJoCo. <a href='https://github.com/wei-hsuan-cheng/legged_robot_mpc_controller' target='_blank' style='text-decoration: none;'><i class='fab fa-github' style=''></i><span style='margin-left: 0.13cm'>legged_robot_mpc_controller</span></a>"
 # slidesurl: ''
 # paperurl: ''
 ---
@@ -15,10 +15,11 @@ A `ros2_control` implementation of **whole-body inverse-dynamics model predictiv
 
 Every control cycle, the MPC optimises the robot's full configuration and velocity together with the **contact wrenches, generalised accelerations and joint torques** over a 1 s horizon, subject to the full rigid-body dynamics in inverse-dynamics form [1, 2]. The optimal control problem is solved with multiple-shooting SQP and HPIPM [3, 4] at 100 to 200 Hz, the policy is evaluated at 1 kHz, and a joint servo executes it.
 
-The same controller runs on three robots:
+The same controller runs on four robots:
 
 - **Unitree G1 and H2 humanoids**: walking, running, stopping and recovering, and uneven terrain with proprioception only.
 - **Upkie wheeled biped** [11]: rolling contacts at the tyres (no-slip and contact-gap equalities instead of planted feet), a planned stand-up from kneeling, and driving over ramps, steps and uneven ground.
+- **Wheel-legged biped** with hip abduction on each leg and a stowed arm: the same rolling contacts, a planned stand-up from sitting, and `jump`, `walk` and `trot` gaits that step sideways, onto 40 mm steps and across rough tiles, with a ground height per tyre and no terrain map.
 
 The floating base comes from proprioceptive state estimation (IMU, joint encoders and the contact schedule; no ground truth in the loop): a contact-aided invariant EKF [9] or a two-stage linear Kalman filter [7], which for the wheeled biped measures the rolling tyres instead of planted feet [8].
 
@@ -28,38 +29,47 @@ The controllers are implemented in `ROS 2 C++` and can be found in <a href='http
 
 # Demos
 
+## Humanoid
+
 <table align="center">
   <tr>
-    <td align="center" width="50%">
-      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/g1.gif?raw=true" width="400" alt="Unitree G1 velocity and base-height control" />
+    <td align="center" width="17%">
+      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/h2_mpc_future_robot_visualization.gif?raw=true" style="width: 100%; height: auto;" alt="Unitree H2 MPC future robot visualization" />
     </td>
-    <td align="center" width="50%">
-      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/h2_mpc_future_robot_visualization.gif?raw=true" width="400" alt="Unitree H2 MPC future robot visualization" />
+    <td align="center" width="58%">
+      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/h2_run.gif?raw=true" style="width: 100%; height: auto;" alt="H2 runs, stops, stumbles, and regains balance" />
+    </td>
+    <td align="center" width="25%">
+      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/h2_uneven_terrain.gif?raw=true" style="width: 100%; height: auto;" alt="H2 walking on uneven terrain with proprioception only" />
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Unitree G1</b><br />Velocity and base-height control</td>
     <td align="center"><b>Unitree H2</b><br />Visualization of MPC future robot trajectory</td>
+    <td align="center"><b>Unitree H2</b><br />Runs, stops, stumbles, and regains balance</td>
+    <td align="center"><b>Unitree H2</b><br />Uneven terrain locomotion with proprioception only</td>
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/h2_run.gif?raw=true" width="800" alt="H2 runs, stops, stumbles, and regains balance" />
-  <br />
-  <b>Unitree H2</b><br />Runs, stops, stumbles, and regains balance
-</p>
+## Wheeled-Biped (with rolling-contact conditions)
 
-<p align="center">
-  <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/h2_uneven_terrain.gif?raw=true" width="700" alt="H2 walking on uneven terrain with proprioception only" />
-  <br />
-  <b>Unitree H2</b><br />Uneven terrain locomotion with proprioception only
-</p>
-
-<p align="center">
-  <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/upkie_standup_course.gif?raw=true" width="500" alt="Upkie swings itself up, balances, and drives through uneven terrain with steps and ramps" />
-  <br />
-  <b>Wheeled-Biped <a href="https://github.com/upkie/upkie">Upkie</a> (with rolling-contact conditions)</b><br />Swings itself up, balances, and drives through uneven terrains with steps and ramps
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="31%">
+      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/upkie_standup_course.gif?raw=true" style="width: 100%; height: auto;" alt="Upkie stands up and drives through a terrain course" />
+    </td>
+    <td align="center" width="35%">
+      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/pineapple_wheel_drive.gif?raw=true" style="width: 100%; height: auto;" alt="Wheel-legged biped stands up from sitting and drives off" />
+    </td>
+    <td align="center" width="35%">
+      <img src="https://github.com/wei-hsuan-cheng/gifs/blob/main/legged_robot_mpc_controller/pineapple_gaits.gif?raw=true" style="width: 100%; height: auto;" alt="Wheel-legged biped steps over rough tiles, steps and ramps, then down a one-wheel ramp" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b><a href="https://github.com/upkie/upkie">Upkie</a></b><br />Swings itself up, balances, and drives through uneven terrains with steps and ramps</td>
+    <td align="center"><b>Wheel-Legged Biped</b><br />Planned stand-up from sitting, then drives off</td>
+    <td align="center"><b>Wheel-Legged Biped</b><br />Stepping gaits over rough tiles, steps and ramps, ending on a one-wheel ramp, without a terrain map</td>
+  </tr>
+</table>
 
 
 # Whole-body inverse-dynamics MPC

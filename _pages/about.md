@@ -24,15 +24,15 @@ Hi, this is Wei-Hsuan Cheng (he/him). I am a robotics researcher (Associate Rese
 
 I build MPC controllers that run in `ros2_control`, from robotic arms to humanoids and wheeled-legged robots:
 
-<table align="center">
+<table align="center" style="table-layout: fixed; width: 100%;">
   <tr>
-    <td align="center" width="20%">
+    <td align="center" width="19.18%" style="padding: 0;">
       <a href="/project/2026-10-legged-robot-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/h2_mpc_future_robot_visualization.gif" style="width: 100%; height: auto;" alt="Unitree H2 walking with the MPC's future robot trajectory" /></a>
     </td>
-    <td align="center" width="20%">
-      <a href="/project/2026-10-legged-robot-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple.gif" style="width: 100%; height: auto;" alt="Pineapple stands up, drives and steps over rough tiles, steps and ramps" /></a>
+    <td align="center" width="21.88%" style="padding: 0;">
+      <a href="/project/2026-10-legged-robot-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_gauntlet.gif" style="width: 100%; height: auto;" alt="Pineapple traverses the gauntlet with RViz above MuJoCo (2x playback)" /></a>
     </td>
-    <td align="center" width="60%">
+    <td align="center" width="58.94%" style="padding: 0;">
       <a href="/project/2026-06-robotic-arm-dynamics-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/dynamics_mpc_controller/ur5_moving_obstacles.gif" style="width: 100%; height: auto;" alt="UR5 inverse-dynamics MPC among moving obstacles" /></a>
     </td>
   </tr>

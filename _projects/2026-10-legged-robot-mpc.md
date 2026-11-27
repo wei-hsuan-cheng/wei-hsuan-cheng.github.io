@@ -52,18 +52,18 @@ The controllers are implemented in `ROS 2 C++` and can be found in <a href='http
 
 ## Wheeled-Biped (with rolling-contact conditions)
 
-<table align="center">
+<table align="center" style="table-layout: fixed; width: 100%;">
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="47.31%" style="padding: 0;">
       <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/upkie_standup_course.gif" style="width: 100%; height: auto;" alt="Upkie stands up and drives through a terrain course" />
     </td>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple.gif" style="width: 100%; height: auto;" alt="Pineapple stands up, drives and steps over rough tiles, steps and ramps" />
+    <td align="center" width="52.69%" style="padding: 0;">
+      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_gauntlet.gif" style="width: 100%; height: auto;" alt="Pineapple traverses the gauntlet with RViz above MuJoCo" />
     </td>
   </tr>
   <tr>
     <td align="center"><b><a href="https://github.com/upkie/upkie">Upkie</a></b><br />Swings itself up, balances, and drives through uneven terrains with steps and ramps</td>
-    <td align="center"><b>Wheel-Legged Pineapple</b><br />Planned stand-up from sitting, driving and stepping over rough tiles, steps and ramps, without a terrain map</td>
+    <td align="center"><b>Wheel-Legged Pineapple</b><br />Stand-up, driving and stepping through the gauntlet<br />RViz above MuJoCo (2x playback)</td>
   </tr>
 </table>
 

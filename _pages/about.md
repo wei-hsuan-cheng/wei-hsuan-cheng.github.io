@@ -30,7 +30,7 @@ I build MPC controllers that run in `ros2_control`, from robotic arms to humanoi
       <a href="/project/2026-10-legged-robot-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/h2_mpc_future_robot_visualization.gif" style="width: 100%; height: auto;" alt="Unitree H2 walking with the MPC's future robot trajectory" /></a>
     </td>
     <td align="center" width="20%">
-      <a href="/project/2026-10-legged-robot-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_sideways.gif" style="width: 100%; height: auto;" alt="Wheeled-biped stands up, then steps sideways left, right and diagonally" /></a>
+      <a href="/project/2026-10-legged-robot-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple.gif" style="width: 100%; height: auto;" alt="Pineapple stands up, drives and steps over rough tiles, steps and ramps" /></a>
     </td>
     <td align="center" width="60%">
       <a href="/project/2026-06-robotic-arm-dynamics-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/dynamics_mpc_controller/ur5_moving_obstacles.gif" style="width: 100%; height: auto;" alt="UR5 inverse-dynamics MPC among moving obstacles" /></a>

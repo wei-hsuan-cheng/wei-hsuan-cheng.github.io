@@ -54,20 +54,16 @@ The controllers are implemented in `ROS 2 C++` and can be found in <a href='http
 
 <table align="center">
   <tr>
-    <td align="center" width="31%">
+    <td align="center" width="50%">
       <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/upkie_standup_course.gif" style="width: 100%; height: auto;" alt="Upkie stands up and drives through a terrain course" />
     </td>
-    <td align="center" width="35%">
-      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_wheel_drive.gif" style="width: 100%; height: auto;" alt="Wheel-legged biped stands up from sitting and drives off" />
-    </td>
-    <td align="center" width="35%">
-      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_gaits.gif" style="width: 100%; height: auto;" alt="Wheel-legged biped steps over rough tiles, steps and ramps, then down a one-wheel ramp" />
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple.gif" style="width: 100%; height: auto;" alt="Pineapple stands up, drives and steps over rough tiles, steps and ramps" />
     </td>
   </tr>
   <tr>
     <td align="center"><b><a href="https://github.com/upkie/upkie">Upkie</a></b><br />Swings itself up, balances, and drives through uneven terrains with steps and ramps</td>
-    <td align="center"><b>Wheel-Legged Biped</b><br />Planned stand-up from sitting, then drives off</td>
-    <td align="center"><b>Wheel-Legged Biped</b><br />Stepping gaits over rough tiles, steps and ramps, ending on a one-wheel ramp, without a terrain map</td>
+    <td align="center"><b>Wheel-Legged Pineapple</b><br />Planned stand-up from sitting, driving and stepping over rough tiles, steps and ramps, without a terrain map</td>
   </tr>
 </table>
 

@@ -26,13 +26,13 @@ I build MPC controllers that run in `ros2_control`, from robotic arms to humanoi
 
 <table align="center">
   <tr>
-    <td align="center" width="19%">
+    <td align="center" width="20%">
       <a href="/project/2026-10-legged-robot-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/h2_mpc_future_robot_visualization.gif" style="width: 100%; height: auto;" alt="Unitree H2 walking with the MPC's future robot trajectory" /></a>
     </td>
-    <td align="center" width="22%">
-      <a href="/project/2026-10-legged-robot-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_wheel_drive.gif" style="width: 100%; height: auto;" alt="Wheeled-biped stands up from sitting and drives off" /></a>
+    <td align="center" width="20%">
+      <a href="/project/2026-10-legged-robot-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_sideways.gif" style="width: 100%; height: auto;" alt="Wheeled-biped stands up, then steps sideways left, right and diagonally" /></a>
     </td>
-    <td align="center" width="59%">
+    <td align="center" width="60%">
       <a href="/project/2026-06-robotic-arm-dynamics-mpc"><img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/dynamics_mpc_controller/ur5_moving_obstacles.gif" style="width: 100%; height: auto;" alt="UR5 inverse-dynamics MPC among moving obstacles" /></a>
     </td>
   </tr>

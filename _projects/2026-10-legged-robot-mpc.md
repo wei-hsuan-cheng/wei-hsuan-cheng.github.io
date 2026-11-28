@@ -58,7 +58,7 @@ The controllers are implemented in `ROS 2 C++` and can be found in <a href='http
       <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/upkie_standup_course.gif" style="width: 100%; height: auto;" alt="Upkie stands up and drives through a terrain course" />
     </td>
     <td align="center" width="50%" style="padding: 0;">
-      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_gauntlet.gif?v=20261128" style="width: 100%; height: auto;" alt="Pineapple traverses the gauntlet with RViz above MuJoCo" />
+      <img src="https://raw.githubusercontent.com/wei-hsuan-cheng/gifs/main/legged_robot_mpc_controller/pineapple_gauntlet.gif?v=20261128-cropped" style="width: 84%; height: auto;" alt="Pineapple traverses the gauntlet with RViz above MuJoCo" />
     </td>
   </tr>
   <tr>
